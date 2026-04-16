@@ -1,0 +1,6 @@
+@HngStageOneWebApi_HostAddress = http://localhost:5289
+
+GET {{HngStageOneWebApi_HostAddress}}/
+Accept: application/json
+
+###
